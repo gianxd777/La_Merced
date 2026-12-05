@@ -564,7 +564,7 @@ document.addEventListener("keydown", e => {
 });
 
 /* ================= CARRUSEL ================= */
-const WA_BANNER = "51915246887";
+const WA_BANNER = "51933088912";
 // Para agregar una imagen nueva: copia una línea, pon la ruta y el mensaje
 const BANNERS = [
   { img: "img/banner1.jpg", msg: "Hola, vi su publicidad de Páginas web a medida y quiero cotizar." },
@@ -595,7 +595,7 @@ const BANNERS = [
   $("#carNext").onclick = () => { ver(i + 1); auto(); };
   $$("button", dots).forEach(d => d.onclick = () => { ver(+d.dataset.k); auto(); });
 
-  // clic en la imagen -> WhatsApp 915246887
+  // clic en la imagen -> WhatsApp 933088912
   let movio = false;
   $$(".car-slide", track).forEach(s => s.onclick = () => {
     if (movio) return;
